@@ -98,13 +98,14 @@ Install required libraries:
 
 ```bash
 pip install -r requirements.txt
-
+```
 ## How to Run
 
 Start the Streamlit application:
 
 ```bash
 streamlit run app.py
+```
 
 The application will open in the browser where users can enter student details and get predicted final marks.
 
